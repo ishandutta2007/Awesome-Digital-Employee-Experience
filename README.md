@@ -36,17 +36,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## ☁️ SaaS/Hosted Platforms
 
-| Platform | Description | Pricing | Size/Valuation |
-|---|---|---|---|
-| **[Tanium Experience](https://www.tanium.com/)** | Real-time endpoint visibility and experience capabilities built on Tanium’s linear-chain architecture for rapid data collection, security, and remediation at scale. | Custom / Contact Sales | $9B Valuation |
-| **[Omnissa Workspace ONE Experience](https://www.omnissa.com/)** | DEX and experience management platform integrated with Workspace ONE UEM, delivering insights, playbooks, and optimization across devices and virtual workspaces. | Custom / Contact Sales | ~$3.8B Valuation |
-| **[Nexthink](https://www.nexthink.com/)** | Pioneer DEX platform providing real-time endpoint telemetry, employee sentiment correlation, AI-driven insights, and autonomous remediation for digital workplace experience. | Custom / Contact Sales | $1.1B Valuation |
-| **[Aternity (Riverbed)](https://www.aternity.com/)** | Digital experience and APM-focused platform that monitors end-user transactions, SaaS applications, and device performance with business activity correlation. | Custom / Contact Sales | ~$1B Revenue |
-| **[ControlUp](https://www.controlup.com/)** | Real-time EUC and DEX platform specializing in VDI/DaaS, physical endpoints, unified communications monitoring, health scoring, and low-code automation. | Custom / Contact Sales | $500M+ Valuation |
-| **[Lakeside SysTrack](https://www.lakesidesoftware.com/)** | High-fidelity endpoint intelligence platform collecting thousands of data points for deep diagnostics, historical analysis, capacity planning, and experience scoring. | Custom / Contact Sales | $100M+ Revenue |
-| **[1E](https://www.1e.com/)** | Autonomous endpoint management and DEX solution with real-time querying (Tachyon), software optimization, and automated remediation across large estates. | Custom / Contact Sales | $50M+ Revenue |
-| **[Device42](https://www.device42.com/)** | IT asset and discovery platform with experience and dependency insights that help teams understand infrastructure impact on employee digital workflows. | Custom / Contact Sales | $50M+ Revenue |
-| **[Login VSI](https://www.loginvsi.com/)** | Performance testing and benchmarking platform for virtual desktops and applications, measuring and optimizing end-user experience in VDI environments. | Custom / Contact Sales | $20M+ Revenue |
+| Platform | Description | Pricing | Free Tier / Trial Limit | Size/Valuation |
+|---|---|---|---|---|
+| **[Tanium Experience](https://www.tanium.com/)** | Real-time endpoint visibility and experience capabilities built on Tanium’s linear-chain architecture for rapid data collection, security, and remediation at scale. | Custom quote (~$20-$70/endpoint/year depending on modules), typically min 2,000 endpoints | No free tier. Custom PoC/trials | $9B Valuation |
+| **[Omnissa Workspace ONE Experience](https://www.omnissa.com/)** | DEX and experience management platform integrated with Workspace ONE UEM, delivering insights, playbooks, and optimization across devices and virtual workspaces. | Custom quote (~$3-$20+ per user/device monthly) | No free tier. 30-day free trial | ~$3.8B Valuation |
+| **[Nexthink](https://www.nexthink.com/)** | Pioneer DEX platform providing real-time endpoint telemetry, employee sentiment correlation, AI-driven insights, and autonomous remediation for digital workplace experience. | Custom quote, priced per endpoint based on chosen modules | No free tier. Custom PoC | $1.1B Valuation |
+| **[Aternity (Riverbed)](https://www.aternity.com/)** | Digital experience and APM-focused platform that monitors end-user transactions, SaaS applications, and device performance with business activity correlation. | Custom quote, dependent on endpoint count and features | No free tier. 14-day free trial | ~$1B Revenue |
+| **[ControlUp](https://www.controlup.com/)** | Real-time EUC and DEX platform specializing in VDI/DaaS, physical endpoints, unified communications monitoring, health scoring, and low-code automation. | Custom quote, priced per monitored device or user | No free tier. 21-day free trial | $500M+ Valuation |
+| **[Lakeside SysTrack](https://www.lakesidesoftware.com/)** | High-fidelity endpoint intelligence platform collecting thousands of data points for deep diagnostics, historical analysis, capacity planning, and experience scoring. | Custom quote, annual subscription per endpoint/user | No free tier. Custom demo | $100M+ Revenue |
+| **[1E](https://www.1e.com/)** | Autonomous endpoint management and DEX solution with real-time querying (Tachyon), software optimization, and automated remediation across large estates. | Custom quote, priced per seat/endpoint per year | No free tier. Custom trial | $50M+ Revenue |
+| **[Device42](https://www.device42.com/)** | IT asset and discovery platform with experience and dependency insights that help teams understand infrastructure impact on employee digital workflows. | Custom quote, starts at ~$1,449/year for up to 100 devices | No free tier. 30-day free trial | $50M+ Revenue |
+| **[Login VSI](https://www.loginvsi.com/)** | Performance testing and benchmarking platform for virtual desktops and applications, measuring and optimizing end-user experience in VDI environments. | Custom quote (Hydra tool transparent at ~$5/user/month) | No free tier. Custom PoC | $20M+ Revenue |
 
 ## 🛠️ Open-Source GitHub Projects
 
