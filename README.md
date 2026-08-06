@@ -2,7 +2,7 @@
 
 # Awesome-Digital-Employee-Experience
 
-## Top Digital Employee Experience (DEX) Platforms Ecosystem
+## 🚀 Top Digital Employee Experience (DEX) Platforms Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Endpoint Telemetry, Employee Experience Scoring, Proactive Remediation & Digital Workplace Visibility*  
@@ -16,13 +16,13 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Size/Valuation |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Device42](https://www.device42.com/)** | IT asset and discovery platform with experience and dependency insights that help teams understand infrastructure impact on employee digital workflows. | Custom / Contact Sales | $50M+ Revenue |
 | **[Login VSI](https://www.loginvsi.com/)** | Performance testing and benchmarking platform for virtual desktops and applications, measuring and optimizing end-user experience in VDI environments. | Custom / Contact Sales | $20M+ Revenue |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Self-hosted uptime monitoring tool with beautiful status pages, multi-protocol checks, and extensive notification integrations.
@@ -94,7 +94,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: Combine **Osquery** or **Netdata** agents for endpoint telemetry, **Prometheus + Grafana** (or **SigNoz / OneUptime**) for storage and visualization, **Zabbix / Checkmk** for alerting and inventory, and scripting/automation layers for a self-hosted digital employee experience platform.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -103,7 +103,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Digital employee experience tools must respect privacy regulations and organizational policies regarding endpoint data collection.
