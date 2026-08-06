@@ -1,6 +1,6 @@
 # Awesome-Digital-Employee-Experience
 
-# Top Digital Employee Experience (DEX) Platforms Ecosystem
+## Top Digital Employee Experience (DEX) Platforms Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Endpoint Telemetry, Employee Experience Scoring, Proactive Remediation & Digital Workplace Visibility*  
