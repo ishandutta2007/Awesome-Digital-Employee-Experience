@@ -1,3 +1,5 @@
+![Banner](assets/banner.svg)
+
 # Awesome-Digital-Employee-Experience
 
 ## Top Digital Employee Experience (DEX) Platforms Ecosystem
