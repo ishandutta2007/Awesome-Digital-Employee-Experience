@@ -22,17 +22,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-| Platform | Description | Pricing |
-|---|---|---|
-| **[Nexthink](https://www.nexthink.com/)** | Pioneer DEX platform providing real-time endpoint telemetry, employee sentiment correlation, AI-driven insights, and autonomous remediation for digital workplace experience. | Custom / Contact Sales |
-| **[ControlUp](https://www.controlup.com/)** | Real-time EUC and DEX platform specializing in VDI/DaaS, physical endpoints, unified communications monitoring, health scoring, and low-code automation. | Custom / Contact Sales |
-| **[Lakeside SysTrack](https://www.lakesidesoftware.com/)** | High-fidelity endpoint intelligence platform collecting thousands of data points for deep diagnostics, historical analysis, capacity planning, and experience scoring. | Custom / Contact Sales |
-| **[1E](https://www.1e.com/)** | Autonomous endpoint management and DEX solution with real-time querying (Tachyon), software optimization, and automated remediation across large estates. | Custom / Contact Sales |
-| **[Tanium Experience](https://www.tanium.com/)** | Real-time endpoint visibility and experience capabilities built on Tanium’s linear-chain architecture for rapid data collection, security, and remediation at scale. | Custom / Contact Sales |
-| **[Omnissa Workspace ONE Experience](https://www.omnissa.com/)** | DEX and experience management platform integrated with Workspace ONE UEM, delivering insights, playbooks, and optimization across devices and virtual workspaces. | Custom / Contact Sales |
-| **[Aternity (Riverbed)](https://www.aternity.com/)** | Digital experience and APM-focused platform that monitors end-user transactions, SaaS applications, and device performance with business activity correlation. | Custom / Contact Sales |
-| **[Device42](https://www.device42.com/)** | IT asset and discovery platform with experience and dependency insights that help teams understand infrastructure impact on employee digital workflows. | Custom / Contact Sales |
-| **[Login VSI](https://www.loginvsi.com/)** | Performance testing and benchmarking platform for virtual desktops and applications, measuring and optimizing end-user experience in VDI environments. | Custom / Contact Sales |
+| Platform | Description | Pricing | Size/Valuation |
+|---|---|---|---|
+| **[Tanium Experience](https://www.tanium.com/)** | Real-time endpoint visibility and experience capabilities built on Tanium’s linear-chain architecture for rapid data collection, security, and remediation at scale. | Custom / Contact Sales | $9B Valuation |
+| **[Omnissa Workspace ONE Experience](https://www.omnissa.com/)** | DEX and experience management platform integrated with Workspace ONE UEM, delivering insights, playbooks, and optimization across devices and virtual workspaces. | Custom / Contact Sales | ~$3.8B Valuation |
+| **[Nexthink](https://www.nexthink.com/)** | Pioneer DEX platform providing real-time endpoint telemetry, employee sentiment correlation, AI-driven insights, and autonomous remediation for digital workplace experience. | Custom / Contact Sales | $1.1B Valuation |
+| **[Aternity (Riverbed)](https://www.aternity.com/)** | Digital experience and APM-focused platform that monitors end-user transactions, SaaS applications, and device performance with business activity correlation. | Custom / Contact Sales | ~$1B Revenue |
+| **[ControlUp](https://www.controlup.com/)** | Real-time EUC and DEX platform specializing in VDI/DaaS, physical endpoints, unified communications monitoring, health scoring, and low-code automation. | Custom / Contact Sales | $500M+ Valuation |
+| **[Lakeside SysTrack](https://www.lakesidesoftware.com/)** | High-fidelity endpoint intelligence platform collecting thousands of data points for deep diagnostics, historical analysis, capacity planning, and experience scoring. | Custom / Contact Sales | $100M+ Revenue |
+| **[1E](https://www.1e.com/)** | Autonomous endpoint management and DEX solution with real-time querying (Tachyon), software optimization, and automated remediation across large estates. | Custom / Contact Sales | $50M+ Revenue |
+| **[Device42](https://www.device42.com/)** | IT asset and discovery platform with experience and dependency insights that help teams understand infrastructure impact on employee digital workflows. | Custom / Contact Sales | $50M+ Revenue |
+| **[Login VSI](https://www.loginvsi.com/)** | Performance testing and benchmarking platform for virtual desktops and applications, measuring and optimizing end-user experience in VDI environments. | Custom / Contact Sales | $20M+ Revenue |
 
 ## Open-Source GitHub Projects
 
