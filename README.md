@@ -36,41 +36,50 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects
 
-- **[Osquery](https://github.com/osquery/osquery)**  
-  Endpoint visibility framework that turns operating systems into relational databases, enabling SQL-based queries for processes, software, network, and system state across fleets.
-
-- **[Netdata](https://github.com/netdata/netdata)**  
-  Real-time performance and health monitoring for systems, containers, and applications with high-resolution metrics, low overhead, and beautiful dashboards.
-
-- **[Prometheus + Grafana](https://github.com/prometheus/prometheus)**  
-  Industry-standard open-source metrics collection, storage, alerting, and visualization stack widely used for endpoint and infrastructure observability.
-
-- **[Zabbix](https://www.zabbix.com/)**  
-  Full-featured open-source monitoring platform supporting agents, SNMP, auto-discovery, alerting, and dashboards for servers, endpoints, and networks.
-
-- **[OneUptime](https://github.com/oneuptime/oneuptime)**  
-  Complete open-source observability platform covering uptime, status pages, logs, APM, error tracking, and incident management in a single system.
-
-- **[SigNoz](https://github.com/SigNoz/signoz)**  
-  Open-source alternative to Datadog/New Relic providing metrics, traces, and logs with OpenTelemetry support for application and infrastructure visibility.
-
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)**  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Self-hosted uptime monitoring tool with beautiful status pages, multi-protocol checks, and extensive notification integrations.
 
-- **[Checkmk](https://github.com/Checkmk/checkmk)**  
-  Powerful open-source IT monitoring platform with agent-based and agentless checks, auto-discovery, and comprehensive reporting.
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+  Real-time performance and health monitoring for systems, containers, and applications with high-resolution metrics, low overhead, and beautiful dashboards.
 
-- **[Icinga](https://github.com/Icinga/icinga2)**  
-  Modern open-source monitoring system (Nagios-compatible) with distributed monitoring, powerful configuration, and flexible alerting.
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  The open and composable observability and data visualization platform.
 
-- **[LibreNMS](https://github.com/librenms/librenms)**  
-  Auto-discovering network and infrastructure monitoring system with strong SNMP support, graphs, and alerting.
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  Industry-standard open-source metrics collection, storage, alerting, and visualization stack widely used for endpoint and infrastructure observability.
 
-- **[Glances](https://github.com/nicolargo/glances)**  
+- **[Glances](https://github.com/nicolargo/glances)** [![GitHub stars](https://img.shields.io/github/stars/nicolargo/glances?style=social&color=white)](https://github.com/nicolargo/glances/stargazers)  
   Cross-platform system monitoring tool that provides a curses- or web-based overview of CPU, memory, disk, network, and processes.
 
-- **[Cockpit](https://github.com/cockpit-project/cockpit)**  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  Open-source alternative to Datadog/New Relic providing metrics, traces, and logs with OpenTelemetry support for application and infrastructure visibility.
+
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  Endpoint visibility framework that turns operating systems into relational databases, enabling SQL-based queries for processes, software, network, and system state across fleets.
+
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+  The plugin-driven server agent for collecting & reporting metrics.
+
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  Fast, cost-effective monitoring solution and time series database.
+
+- **[Cockpit](https://github.com/cockpit-project/cockpit)** [![GitHub stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social&color=white)](https://github.com/cockpit-project/cockpit/stargazers)  
   Web-based Linux server administration and monitoring interface offering real-time system metrics and management capabilities.
+
+- **[OneUptime](https://github.com/oneuptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/oneuptime/oneuptime?style=social&color=white)](https://github.com/oneuptime/oneuptime/stargazers)  
+  Complete open-source observability platform covering uptime, status pages, logs, APM, error tracking, and incident management in a single system.
+
+- **[Fleet](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  Open-source device management, built on osquery.
+
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+  Auto-discovering network and infrastructure monitoring system with strong SNMP support, graphs, and alerting.
+
+- **[Checkmk](https://github.com/Checkmk/checkmk)** [![GitHub stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+  Powerful open-source IT monitoring platform with agent-based and agentless checks, auto-discovery, and comprehensive reporting.
+
+- **[Icinga](https://github.com/Icinga/icinga2)** [![GitHub stars](https://img.shields.io/github/stars/Icinga/icinga2?style=social&color=white)](https://github.com/Icinga/icinga2/stargazers)  
+  Modern open-source monitoring system (Nagios-compatible) with distributed monitoring, powerful configuration, and flexible alerting.
 
 ### Additional Strong Open-Source Options
 
