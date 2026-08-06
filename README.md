@@ -1,3 +1,9 @@
+
+<!--
+meta_title: Awesome Digital Employee Experience (DEX) Platforms
+meta_description: A curated list of the best SaaS and Open-Source Digital Employee Experience (DEX) platforms, endpoint telemetry, and observability tools.
+keywords: Digital Employee Experience, DEX, Endpoint Telemetry, SaaS, Open Source, Observability, IT Operations, VDI, Digital Workplace
+-->
 ![Banner](assets/banner.svg)
 
 # Awesome-Digital-Employee-Experience
